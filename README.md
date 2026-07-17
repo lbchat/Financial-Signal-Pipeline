@@ -127,8 +127,6 @@ The results showed that:
 
 ```bash
 .
-├── DL_QUANTUM_FINANCE.ipynb
-├── dl_quantum_finance.py
 ├── ATIVO-SECRETO.csv
-├── README.md
-└── /outputs (optional)
+├── Financial_Signal_Pipeline.ipynb
+└── README.md
